@@ -1,0 +1,41 @@
+text,label
+"You guys charged me twice for the exact same ride yesterday morning",billing
+"theres a random $8 fee on my credit card statement from your app",billing
+"I already bought the annual pass last month why am I still getting billed monthly? Please refund this",billing
+"money back pls",billing
+"App showed $4 before I unlocked the bike, but I got billed $7.50",billing
+"I returned the bike with 5 mins to spare and still got hit with an overtime charge",billing
+"Need a proper invoice for work expenses, the PDF you sent has the wrong amount",billing
+"Used a 20% off coupon code, it applied on screen, yet I paid full price",billing
+"Someone hacked my account and took a ride, I want that charge canceled",billing
+"my subsription went up by 10 bucks without any warning",billing
+"front tire is completely flat on the bike I just unlocked",bike_fault
+"The steering is super wobbly and crooked, felt unsafe",bike_fault
+"Chain popped off twice while going uphill, had to push the bike all the way back.",bike_fault
+"front basket is cracked and about to fall off",bike_fault
+"Pedals are making a loud clicking and grinding sound",bike_fault
+"left brake cable is loose, barely stops the bike",bike_fault
+"Phone mount rubber strap is snapped so my phone fell out",bike_fault
+"QR code and frame ID are scratched out so I cant scan it, its the green bike near the corner",bike_fault
+"Electric assist cut out halfway up the hill even though it said 60% battery",bike_fault
+"saddle is torn up and soaked with rainwater",bike_fault
+"All docks at the Bloor station were full so I wasted 15 mins looking for another spot",station
+"zero bikes at the metro exit rack every single morning",station
+"Kiosk screen at the Queen West hub is frozen and wont take input",station
+"Locked the bike in firmly, waited, no green light and the timer is still running!",station
+"Can you add a docking station near the university library? Current one is way too far",station
+"App map said 4 bikes available here, walked over and the rack is totally empty",station
+"docking slot #4 is jammed and wont release the bike",station
+"Card reader at the waterfront station is broken, doesnt detect tap",station
+"Roadwork barriers are blocking the entire station by the square",station
+"One of the metal docks is bent sideways so the bike wheel wont fit in",station
+"reset pasword email never arrives or says invalid token",account
+"Where in settings do I update my expired debit card?",account
+"entered the wrong PIN a few times and now Im locked out",account
+"Need to change the email address and last name on my profile",account
+"Accidentally created two profiles with different emails, can you combine them?",account
+"Every time I force close the app I have to sign back in again",account
+"Can I add a family member under my current plan?",account
+"Moving out of town next week, how do I permanently delete my account?",account
+"SMS verification code is still going to my old cell number",account
+"wont let me register, keeps saying invalid email format even though its normal",account
