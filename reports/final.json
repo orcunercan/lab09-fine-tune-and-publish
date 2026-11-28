@@ -1,0 +1,31 @@
+{
+  "final_method": "full",
+  "size": 300,
+  "seed": 42,
+  "test_most_common": {
+    "accuracy": 0.2917,
+    "macro_f1": 0.1129
+  },
+  "test_tfidf": {
+    "accuracy": 0.8375,
+    "macro_f1": 0.837
+  },
+  "test_full": {
+    "accuracy": 0.8958,
+    "macro_f1": 0.8985
+  },
+  "own_tfidf": {
+    "accuracy": 0.725,
+    "macro_f1": 0.7318
+  },
+  "own_full": {
+    "accuracy": 0.775,
+    "macro_f1": 0.778
+  },
+  "val_mean_at_largest_size": {
+    "full": 0.9014,
+    "head_only": 0.7986,
+    "most_common": 0.2875,
+    "tfidf": 0.868
+  }
+}
