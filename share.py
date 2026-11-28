@@ -7,7 +7,12 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 MODEL_DIR = Path("model")
 FINAL = Path("reports") / "final.json"
-REQUIRED_HEADINGS = ["## Intended use", "## Training data", "## Results", "## Limitations"]
+REQUIRED_HEADINGS = [
+    "## Intended use",
+    "## Training data",
+    "## Results",
+    "## Limitations",
+]
 
 
 def model_card(final: dict) -> str:

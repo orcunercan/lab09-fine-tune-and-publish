@@ -30,7 +30,11 @@ def run_one(method, sample, val, seed, model_name):
     model, tokenizer, log = fine_tune(
         sample, val, seed=seed, model_name=model_name, **SETTINGS[method]
     )
-    return (lambda texts: predict(model, tokenizer, list(texts))), log, (model, tokenizer)
+    return (
+        (lambda texts: predict(model, tokenizer, list(texts))),
+        log,
+        (model, tokenizer),
+    )
 
 
 def main(sizes=SIZES, seeds=SEEDS, model_name=MODEL_NAME) -> dict:
@@ -59,7 +63,9 @@ def main(sizes=SIZES, seeds=SEEDS, model_name=MODEL_NAME) -> dict:
                     }
                 )
                 print(rows[-1])
-                epochs += [{"method": method, "size": size, "seed": seed, **r} for r in log]
+                epochs += [
+                    {"method": method, "size": size, "seed": seed, **r} for r in log
+                ]
                 if size == max(sizes) and seed == seeds[0]:
                     kept[method] = (predict_fn, fitted)
 
